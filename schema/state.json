@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Config",
+  "description": "Contract configuration state",
+  "type": "object",
+  "required": ["owner", "token_count"],
+  "properties": {
+    "owner": {
+      "type": "string",
+      "description": "Contract owner address"
+    },
+    "token_count": {
+      "type": "integer",
+      "format": "uint32",
+      "description": "Total number of registered tokens"
+    }
+  }
+}

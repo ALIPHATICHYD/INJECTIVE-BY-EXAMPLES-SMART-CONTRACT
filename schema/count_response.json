@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ListTokensResponse",
+  "description": "Response from listing all tokens",
+  "type": "object",
+  "required": ["tokens"],
+  "properties": {
+    "tokens": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["denom", "name", "symbol", "decimals", "registered_by"],
+        "properties": {
+          "denom": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "symbol": {
+            "type": "string"
+          },
+          "decimals": {
+            "type": "integer",
+            "format": "uint8"
+          },
+          "registered_by": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "List of all registered tokens"
+    }
+  }
+}
